@@ -1,0 +1,7 @@
+.deps/
+.venv/
+__pycache__/
+*.pyc
+scene.json
+test_scene_roundtrip.json
+test_scene_unknown.json
